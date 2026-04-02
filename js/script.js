@@ -15,7 +15,8 @@ document.addEventListener("DOMContentLoaded", function () {
   // Open modal
   videoButton.addEventListener("click", function () {
     modal.style.display = "block";
-    videoPlayer.src = "https://www.youtube.com/embed/8sXRyHI3bLw?autoplay=1";
+    videoPlayer.src =
+      "https://www.youtube.com/embed/1l4w7uHdNaQ?si=Al1DBTdSL87uF8KB";
   });
 
   // Close modal button
